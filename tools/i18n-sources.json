@@ -126,7 +126,6 @@
  },
  "games.en": {
   ".items[id=:domino#0].links[0].label": "3490dab1be68",
-  ".items[id=:domino#0].links[1].label": "463d463f2195",
   ".items[id=:domino#0].plat": "7643717703e9",
   ".items[id=:domino#0].s": "79e006e37cb8",
   ".items[id=:domino#0].say": "8f7e4542a37e",
@@ -162,7 +161,6 @@
  },
  "games.ko": {
   ".items[id=:domino#0].links[0].label": "3490dab1be68",
-  ".items[id=:domino#0].links[1].label": "463d463f2195",
   ".items[id=:domino#0].plat": "7643717703e9",
   ".items[id=:domino#0].s": "79e006e37cb8",
   ".items[id=:domino#0].say": "8f7e4542a37e",
@@ -198,7 +196,6 @@
  },
  "games.zh": {
   ".items[id=:domino#0].links[0].label": "3490dab1be68",
-  ".items[id=:domino#0].links[1].label": "463d463f2195",
   ".items[id=:domino#0].plat": "7643717703e9",
   ".items[id=:domino#0].s": "79e006e37cb8",
   ".items[id=:domino#0].say": "8f7e4542a37e",
@@ -348,7 +345,9 @@
   ".items[d=2026.09.17#0].p": "cb18d4c98782",
   ".items[d=2026.09.17#0].t": "02ec4faf2599",
   ".items[d=2026.10.26#0].p": "b4d91d9fd6ba",
-  ".items[d=2026.10.26#0].t": "93894ec0c930"
+  ".items[d=2026.10.26#0].t": "93894ec0c930",
+  ".items[d=2026.12.09#0].p": "d79c4fbd21f1",
+  ".items[d=2026.12.09#0].t": "b6fabdaf574e"
  },
  "topics.ko": {
   ".items[d=2025.07.15#0].p": "0d929dfcca79",
@@ -364,7 +363,9 @@
   ".items[d=2026.09.17#0].p": "cb18d4c98782",
   ".items[d=2026.09.17#0].t": "02ec4faf2599",
   ".items[d=2026.10.26#0].p": "b4d91d9fd6ba",
-  ".items[d=2026.10.26#0].t": "93894ec0c930"
+  ".items[d=2026.10.26#0].t": "93894ec0c930",
+  ".items[d=2026.12.09#0].p": "d79c4fbd21f1",
+  ".items[d=2026.12.09#0].t": "b6fabdaf574e"
  },
  "topics.zh": {
   ".items[d=2025.07.15#0].p": "0d929dfcca79",
@@ -380,6 +381,8 @@
   ".items[d=2026.09.17#0].p": "cb18d4c98782",
   ".items[d=2026.09.17#0].t": "02ec4faf2599",
   ".items[d=2026.10.26#0].p": "b4d91d9fd6ba",
-  ".items[d=2026.10.26#0].t": "93894ec0c930"
+  ".items[d=2026.10.26#0].t": "93894ec0c930",
+  ".items[d=2026.12.09#0].p": "d79c4fbd21f1",
+  ".items[d=2026.12.09#0].t": "b6fabdaf574e"
  }
 }
