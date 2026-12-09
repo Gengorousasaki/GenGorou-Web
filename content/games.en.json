@@ -1,6 +1,36 @@
 {
   "items": [
     {
+      "id": "domino",
+      "t": "DomiDomiDomino",
+      "s": "Team up with 1–4 players to stand up a domino run — then knock it ALL down together. You want to hurry, but hurry and it all comes crashing down. Earn coins, buy risky upgrades, and build chain reactions of hundreds. Playable solo, too.",
+      "st": "Early Access 2027.1.27",
+      "soon": true,
+      "plat": "Steam / 1–4 player co-op",
+      "shots": [
+        "/img/domino_ss0.jpg",
+        "/img/domino_ss1.jpg",
+        "/img/domino_ss2.jpg"
+      ],
+      "phone": [],
+      "watch": "",
+      "tagline": "",
+      "thumb": "/img/domino_header.jpg",
+      "links": [
+        {
+          "label": "Wishlist on Steam",
+          "url": "https://store.steampowered.com/app/5661980/DomiDomiDomino/"
+        },
+        {
+          "label": "Press kit",
+          "url": "/domidomidomino/"
+        }
+      ],
+      "gen": "wave",
+      "flip": false,
+      "say": "We knock them down at the end. …Don't push it yet."
+    },
+    {
       "id": "guild",
       "t": "Scrappy Guild",
       "s": "Pool your wits with friends and take on the Demon Lord with the strongest deck. A co-op deckbuilding roguelike where talking it out with your friends is what makes you strong.",

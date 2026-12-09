@@ -1,6 +1,36 @@
 {
   "items": [
     {
+      "id": "domino",
+      "t": "DomiDomiDomino",
+      "s": "1〜4人合作立起多米诺骨牌，最后大家一起推倒！想赶时间，可一着急就会碰倒。用金币强化，挑战数百块的大连锁。单人也能玩的合作多米诺动作游戏。",
+      "st": "2027.1.27 抢先体验开始",
+      "soon": true,
+      "plat": "Steam / 1〜4人合作",
+      "shots": [
+        "/img/domino_ss0.jpg",
+        "/img/domino_ss1.jpg",
+        "/img/domino_ss2.jpg"
+      ],
+      "phone": [],
+      "watch": "",
+      "tagline": "",
+      "thumb": "/img/domino_header.jpg",
+      "links": [
+        {
+          "label": "在Steam上加入愿望单",
+          "url": "https://store.steampowered.com/app/5661980/DomiDomiDomino/"
+        },
+        {
+          "label": "媒体资料",
+          "url": "/domidomidomino/"
+        }
+      ],
+      "gen": "wave",
+      "flip": false,
+      "say": "最后才推倒。…现在先别推。"
+    },
+    {
       "id": "guild",
       "t": "Scrappy Guild",
       "s": "和伙伴集思广益，用最强卡组挑战魔王的合作卡组构筑肉鸽游戏。和朋友的讨论，就是你的力量。",

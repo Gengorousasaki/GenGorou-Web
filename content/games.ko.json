@@ -1,6 +1,36 @@
 {
   "items": [
     {
+      "id": "domino",
+      "t": "DomiDomiDomino",
+      "s": "1~4명이 협력해서 도미노를 세우고, 마지막에 다 함께 쓰러뜨린다! 서두르고 싶지만, 서두르면 넘어뜨리고 만다. 코인으로 강화해서 수백 개의 대연쇄를 노리는 협력 도미노 액션. 혼자서도 즐길 수 있습니다.",
+      "st": "2027.1.27 앞서 해보기 시작 예정",
+      "soon": true,
+      "plat": "Steam / 1~4인 협력",
+      "shots": [
+        "/img/domino_ss0.jpg",
+        "/img/domino_ss1.jpg",
+        "/img/domino_ss2.jpg"
+      ],
+      "phone": [],
+      "watch": "",
+      "tagline": "",
+      "thumb": "/img/domino_header.jpg",
+      "links": [
+        {
+          "label": "Steam 찜하기",
+          "url": "https://store.steampowered.com/app/5661980/DomiDomiDomino/"
+        },
+        {
+          "label": "프레스 키트",
+          "url": "/domidomidomino/"
+        }
+      ],
+      "gen": "wave",
+      "flip": false,
+      "say": "쓰러뜨리는 건 마지막에. …아직 밀지 마."
+    },
+    {
       "id": "guild",
       "t": "Scrappy Guild",
       "s": "동료와 머리를 맞대고 최강의 덱으로 마왕에 도전하는 협력 덱빌딩 로그라이크. 친구와의 작전 회의가 그대로 힘이 된다.",

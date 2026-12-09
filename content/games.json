@@ -1,6 +1,36 @@
 {
   "items": [
     {
+      "id": "domino",
+      "t": "DomiDomiDomino",
+      "s": "1〜4人で協力してドミノを立て、最後にみんなで倒す！ 急ぎたいのに、あわてると倒してしまう。コインで強化して、数百個の大連鎖をめざす協力ドミノアクション。ソロでも遊べます。",
+      "st": "2027.1.27 早期アクセス開始予定",
+      "soon": true,
+      "plat": "Steam / 1〜4人協力",
+      "shots": [
+        "/img/domino_ss0.jpg",
+        "/img/domino_ss1.jpg",
+        "/img/domino_ss2.jpg"
+      ],
+      "phone": [],
+      "watch": "",
+      "tagline": "",
+      "thumb": "/img/domino_header.jpg",
+      "links": [
+        {
+          "label": "Steamでウィッシュリスト",
+          "url": "https://store.steampowered.com/app/5661980/DomiDomiDomino/"
+        },
+        {
+          "label": "プレスキット",
+          "url": "/domidomidomino/"
+        }
+      ],
+      "gen": "wave",
+      "flip": false,
+      "say": "倒すのは最後。…まだ押さないで。"
+    },
+    {
       "id": "guild",
       "t": "がむしゃらギルド",
       "s": "仲間と知恵を出し合い、最強のデッキで魔王に挑む協力デッキ構築ローグライク。友達との話し合いが、そのまま強さになる。",
