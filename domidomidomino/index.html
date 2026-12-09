@@ -72,12 +72,12 @@
     <tr><th data-t="f_genre">ジャンル</th><td data-t="f_genre_v">協力ドミノ立てアクション</td></tr>
     <tr><th data-t="f_players">プレイ人数</th><td data-t="f_players_v">1〜4人（オンライン協力。ソロでも最後まで遊べます）</td></tr>
     <tr><th data-t="f_platform">対応機種</th><td>PC (Steam / Windows)</td></tr>
-    <tr><th data-t="f_release">発売日</th><td data-t="f_release_v">未定</td></tr>
+    <tr><th data-t="f_release">発売日</th><td data-t="f_release_v">2027年1月28日（早期アクセス）</td></tr>
     <tr><th data-t="f_price">価格</th><td data-t="f_price_v">500円</td></tr>
     <tr><th data-t="f_lang">対応言語</th><td data-t="f_lang_v">日本語 / 英語 / 韓国語 / 中国語（簡体字）</td></tr>
     <tr><th data-t="f_controls">操作</th><td data-t="f_controls_v">キーボードとマウス</td></tr>
     <tr><th data-t="f_content">内容</th><td data-t="f_content_v">全6ラウンド（目標 10 → 30 → 50 → 100 → 250 → 500個）／強化・アイテム 18種類／実績 16個／着せ替え 16個</td></tr>
-    <tr><th>Steam</th><td data-t="steam_soon">ストアページ準備中</td></tr>
+    <tr><th>Steam</th><td><a href="https://store.steampowered.com/app/5661980/DomiDomiDomino/" target="_blank" rel="noopener">store.steampowered.com/app/5661980</a></td></tr>
     <tr><th data-t="f_contact">連絡先</th><td><a href="mailto:gengorougames@gmail.com">gengorougames@gmail.com</a></td></tr>
   </table>
   <img src="cutouts/thumbs/genchan_point.png" alt="">
@@ -108,7 +108,7 @@
   <h2 id="features" data-t="nav_features">特徴</h2>
   <!-- 特徴ごとにゲームの絵を1枚（GIF は動く） -->
   <div class="feats">
-    <div><div class="pic"><img class="fill" src="screenshots/thumbs/screenshot_07.jpg" alt="" loading="lazy"></div>
+    <div><div class="pic"><img class="fill" src="screenshots/thumbs/screenshot_05.jpg" alt="" loading="lazy"></div>
       <p data-t="feat1"><b>1〜4人のオンライン協力。</b>フレンドと参加コードで合流。ソロでも最後まで遊べます。</p></div>
     <div><div class="pic"><img class="fill" src="gifs/gif_01_place.gif" alt="" loading="lazy"></div>
       <p data-t="feat2"><b>1個1個が物理で動くドミノ。</b>手の震えも、置く速さも、そのまま結果に出ます。</p></div>
@@ -131,7 +131,7 @@
 <section class="sheet">
   <h2 id="trailer" data-t="nav_trailer">トレーラー</h2>
   <video controls preload="metadata" poster="img/poster.jpg" src="video/DomiDomiDomino_PV_1080p.mp4"></video>
-  <p class="note" style="margin-top:8px"><span data-t="trailer_note">約66秒・1920×1080。字幕なし、音はゲームの音だけです。</span>
+  <p class="note" style="margin-top:8px"><span data-t="trailer_note">約60秒・1920×1080。字幕なし、音はゲームの音だけです。</span>
     <a href="video/DomiDomiDomino_PV_1080p.mp4" download data-t="dl_mp4">MP4 をダウンロード</a></p>
 
   <!-- ============ スクリーンショット ============ -->
@@ -233,7 +233,7 @@
   <table>
     <tr><th data-t="c_mail">メール</th><td><a href="mailto:gengorougames@gmail.com">gengorougames@gmail.com</a></td></tr>
     <tr><th>X</th><td><a href="https://x.com/gengorou__game" target="_blank" rel="noopener">@gengorou__game</a></td></tr>
-    <tr><th>Steam</th><td data-t="steam_soon">ストアページ準備中</td></tr>
+    <tr><th>Steam</th><td><a href="https://store.steampowered.com/app/5661980/DomiDomiDomino/" target="_blank" rel="noopener">store.steampowered.com/app/5661980</a></td></tr>
   </table>
 
 </section>
@@ -249,14 +249,15 @@
 <script>
 // ---- 素材の一覧（足す・並べ替えるときはここを直す）----
 const SHOTS = [
-  "screenshot_07", "screenshot_04", "screenshot_10", "screenshot_05", "screenshot_06", "screenshot_12",
-  "screenshot_01", "screenshot_02", "screenshot_03", "screenshot_08", "screenshot_09", "screenshot_11",
+  "screenshot_16", "screenshot_02", "screenshot_05", "screenshot_12", "screenshot_01", "screenshot_06",
+  "screenshot_07", "screenshot_08", "screenshot_09", "screenshot_10", "screenshot_11", "screenshot_14",
+  "screenshot_15", "screenshot_17", "screenshot_18", "screenshot_03", "screenshot_04", "screenshot_13",
   "screenshot_hud_01", "screenshot_hud_02", "screenshot_hud_03"
 ];
-const GIFS = ["gif_01_place", "gif_02_accident", "gif_03_throw", "gif_04_shop", "gif_05_course", "gif_06_chain", "gif_07_topdown"];
+const GIFS = ["gif_00_crash", "gif_01_place", "gif_02_accident", "gif_03_throw", "gif_04_shop", "gif_11_items_a", "gif_12_items_b", "gif_13_machine", "gif_10_robots", "gif_05_course", "gif_06_chain", "gif_07_topdown", "gif_08_goal", "gif_09_logo"];
 // ロゴの PNG の画素を測った値（8刻みに丸めてある）
 const COLORS = ["#58D098", "#2060C8", "#F0D070", "#F09860", "#D02028", "#70A0D0", "#18B088"];
-const UPDATED = "2026-11-26";
+const UPDATED = "2026-12-09";
 
 // ---- 訳（日本語は HTML に書いてある文がそのまま元になる）----
 const T = {
@@ -267,7 +268,7 @@ en: {
   title: "DomiDomiDomino",
   tagline: "Stand them up. Knock them ALL down. A 1–4 player co-op domino game.",
   f_title: "Title", f_title_v: "DomiDomiDomino", f_dev: "Developer / Publisher", f_genre: "Genre", f_genre_v: "Co-op domino-building action",
-  f_players: "Players", f_players_v: "1–4 (online co-op; fully playable solo)", f_platform: "Platform", f_release: "Release date", f_release_v: "TBA",
+  f_players: "Players", f_players_v: "1–4 (online co-op; fully playable solo)", f_platform: "Platform", f_release: "Release date", f_release_v: "January 28, 2027 (Early Access)",
   f_price: "Price", f_price_v: "¥500 (Japan)", f_lang: "Languages", f_lang_v: "Japanese / English / Korean / Simplified Chinese",
   f_controls: "Controls", f_controls_v: "Keyboard and mouse", f_content: "Content",
   f_content_v: "6 rounds (targets of 10 → 30 → 50 → 100 → 250 → 500 dominoes) / 18 upgrades and items / 16 achievements / 16 cosmetics",
@@ -286,7 +287,7 @@ en: {
   feat6: "<b>A growing room and a 3D course.</b> Place ramps, steps, bridges and platforms to rebuild the course yourself.",
   feat7: "<b>Unlockable cosmetics.</b> Hats, body patterns, gloves and domino patterns from achievements.",
   feat8: "<b>From day to night, to a 500-domino chain.</b> Everyone watches together as the run you built comes down.",
-  trailer_note: "About 66 seconds, 1920×1080. No captions; game audio only.",
+  trailer_note: "About 60 seconds, 1920×1080. No captions; game audio only.",
   screens_note: "1920×1080 PNG. Click to open full size. The last three show the actual in-game view.",
   logos_note: "Logos and icon are transparent PNGs.", logo1: "Logo, one line (PNG)", logo_dark: "On a dark background", logo2: "Logo, two lines (PNG)", icon: "Icon 1024 (PNG)",
   ka1: "Key art with logo 1232×706", ka2: "Key art, no logo 3840×1240", ka3: "Key art with logo 920×430", ka4: "Key art, vertical 748×896",
@@ -321,7 +322,7 @@ ko: {
   title: "DomiDomiDomino",
   tagline: "세우고, 또 세우고, 마지막엔 다 함께 쓰러뜨린다. 1~4인 협동 도미노 액션.",
   f_title: "타이틀", f_title_v: "DomiDomiDomino", f_dev: "개발 · 배급", f_genre: "장르", f_genre_v: "협동 도미노 세우기 액션",
-  f_players: "플레이 인원", f_players_v: "1~4명 (온라인 협동. 혼자서도 끝까지 플레이 가능)", f_platform: "플랫폼", f_release: "출시일", f_release_v: "미정",
+  f_players: "플레이 인원", f_players_v: "1~4명 (온라인 협동. 혼자서도 끝까지 플레이 가능)", f_platform: "플랫폼", f_release: "출시일", f_release_v: "2027년 1월 28일 (앞서 해보기)",
   f_price: "가격", f_price_v: "500엔 (일본 기준)", f_lang: "지원 언어", f_lang_v: "일본어 / 영어 / 한국어 / 중국어 간체",
   f_controls: "조작", f_controls_v: "키보드와 마우스", f_content: "내용",
   f_content_v: "총 6라운드 (목표 10 → 30 → 50 → 100 → 250 → 500개) / 강화 · 아이템 18종 / 도전 과제 16개 / 꾸미기 16개",
@@ -340,7 +341,7 @@ ko: {
   feat6: "<b>넓어지는 방과 입체 코스.</b> 경사로 · 계단 · 다리 · 받침대를 직접 놓아 코스를 바꿀 수 있습니다.",
   feat7: "<b>도전 과제로 늘어나는 꾸미기.</b> 모자, 몸 무늬, 장갑, 도미노 무늬.",
   feat8: "<b>낮에서 밤으로, 마지막은 500개의 대연쇄.</b> 모두가 세운 도미노가 쓰러지는 모습을 함께 지켜봅니다.",
-  trailer_note: "약 66초 · 1920×1080. 자막 없음, 소리는 게임 소리뿐입니다.",
+  trailer_note: "약 60초 · 1920×1080. 자막 없음, 소리는 게임 소리뿐입니다.",
   screens_note: "1920×1080 PNG. 클릭하면 원본 크기로 열립니다. 마지막 3장은 실제 플레이 화면입니다.",
   logos_note: "로고와 아이콘은 배경이 투명한 PNG입니다.", logo1: "로고 1줄 (PNG)", logo_dark: "어두운 배경에서의 모습", logo2: "로고 2줄 (PNG)", icon: "아이콘 1024 (PNG)",
   ka1: "키 아트 (로고 포함) 1232×706", ka2: "키 아트 (로고 없음) 3840×1240", ka3: "키 아트 (로고 포함) 920×430", ka4: "키 아트 세로 748×896",
@@ -375,7 +376,7 @@ zh: {
   title: "DomiDomiDomino",
   tagline: "立起来，再立起来，最后大家一起推倒。1～4人合作多米诺动作游戏。",
   f_title: "名称", f_title_v: "DomiDomiDomino", f_dev: "开发 · 发行", f_genre: "类型", f_genre_v: "合作多米诺搭建动作",
-  f_players: "游玩人数", f_players_v: "1～4人（在线合作，单人也能玩到最后）", f_platform: "平台", f_release: "发售日", f_release_v: "待定",
+  f_players: "游玩人数", f_players_v: "1～4人（在线合作，单人也能玩到最后）", f_platform: "平台", f_release: "发售日", f_release_v: "2027年1月28日（抢先体验）",
   f_price: "价格", f_price_v: "500日元（日本区）", f_lang: "支持语言", f_lang_v: "日语 / 英语 / 韩语 / 简体中文",
   f_controls: "操作", f_controls_v: "键盘与鼠标", f_content: "内容",
   f_content_v: "共6回合（目标 10 → 30 → 50 → 100 → 250 → 500 块）／强化与道具 18 种／成就 16 个／装扮 16 个",
@@ -394,7 +395,7 @@ zh: {
   feat6: "<b>不断变大的房间与立体赛道。</b>自己放置斜坡、台阶、桥和高台，重新搭建路线。",
   feat7: "<b>通过成就解锁装扮。</b>头饰、身体花纹、手套、骨牌花纹。",
   feat8: "<b>从白天到夜晚，最后是500块的大连锁。</b>大家一起看着亲手立起的骨牌倒下。",
-  trailer_note: "约66秒，1920×1080。无字幕，只有游戏内的声音。",
+  trailer_note: "约60秒，1920×1080。无字幕，只有游戏内的声音。",
   screens_note: "1920×1080 的 PNG。点击可打开原图。最后3张是实际游玩画面。",
   logos_note: "标志和图标是背景透明的 PNG。", logo1: "标志 单行 (PNG)", logo_dark: "深色背景上的效果", logo2: "标志 双行 (PNG)", icon: "图标 1024 (PNG)",
   ka1: "主视觉图（含标志）1232×706", ka2: "主视觉图（无标志）3840×1240", ka3: "主视觉图（含标志）920×430", ka4: "主视觉图 竖版 748×896",
