@@ -125,6 +125,13 @@
   ".items[id=:ui#0].ng": "8e04f4e88ec9"
  },
  "games.en": {
+  ".items[id=:domino#0].links[0].label": "3490dab1be68",
+  ".items[id=:domino#0].links[1].label": "463d463f2195",
+  ".items[id=:domino#0].plat": "7643717703e9",
+  ".items[id=:domino#0].s": "79e006e37cb8",
+  ".items[id=:domino#0].say": "8f7e4542a37e",
+  ".items[id=:domino#0].st": "7da5b862bf54",
+  ".items[id=:domino#0].t": "d79c4fbd21f1",
   ".items[id=:guild#0].links[0].label": "9888a1a77ae1",
   ".items[id=:guild#0].plat": "17402de3fb29",
   ".items[id=:guild#0].s": "2e0d38f18afa",
@@ -154,6 +161,13 @@
   ".items[id=:watch#0].tagline": "a9c4ccd5c1a7"
  },
  "games.ko": {
+  ".items[id=:domino#0].links[0].label": "3490dab1be68",
+  ".items[id=:domino#0].links[1].label": "463d463f2195",
+  ".items[id=:domino#0].plat": "7643717703e9",
+  ".items[id=:domino#0].s": "79e006e37cb8",
+  ".items[id=:domino#0].say": "8f7e4542a37e",
+  ".items[id=:domino#0].st": "7da5b862bf54",
+  ".items[id=:domino#0].t": "d79c4fbd21f1",
   ".items[id=:guild#0].links[0].label": "9888a1a77ae1",
   ".items[id=:guild#0].plat": "17402de3fb29",
   ".items[id=:guild#0].s": "2e0d38f18afa",
@@ -183,6 +197,13 @@
   ".items[id=:watch#0].tagline": "a9c4ccd5c1a7"
  },
  "games.zh": {
+  ".items[id=:domino#0].links[0].label": "3490dab1be68",
+  ".items[id=:domino#0].links[1].label": "463d463f2195",
+  ".items[id=:domino#0].plat": "7643717703e9",
+  ".items[id=:domino#0].s": "79e006e37cb8",
+  ".items[id=:domino#0].say": "8f7e4542a37e",
+  ".items[id=:domino#0].st": "7da5b862bf54",
+  ".items[id=:domino#0].t": "d79c4fbd21f1",
   ".items[id=:guild#0].links[0].label": "9888a1a77ae1",
   ".items[id=:guild#0].plat": "17402de3fb29",
   ".items[id=:guild#0].s": "2e0d38f18afa",
