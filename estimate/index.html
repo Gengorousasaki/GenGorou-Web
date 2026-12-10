@@ -249,24 +249,24 @@ footer a{color:var(--ink)}
     <div class="grid2">
       <div class="f">
         <label for="f-name" data-t="nameL">お名前 / 会社名・チーム名<span class="req">必須</span></label>
-        <input id="f-name" type="text" placeholder="例：佐々木 / 〇〇スタジオ" data-tp="namePh" autocomplete="name">
+        <input id="f-name" type="text" maxlength="60" placeholder="例：佐々木 / 〇〇スタジオ" data-tp="namePh" autocomplete="name">
       </div>
       <div class="f">
         <label for="f-mail" data-t="mailL">メールアドレス<span class="req">必須</span></label>
-        <input id="f-mail" type="email" placeholder="例：you@example.com" data-tp="mailPh" autocomplete="email">
+        <input id="f-mail" type="email" maxlength="254" placeholder="例：you@example.com" data-tp="mailPh" autocomplete="email">
       </div>
       <div class="f">
         <label for="f-contact" data-t="contactL">その他の連絡手段</label>
-        <input id="f-contact" type="text" placeholder="例：X @xxxx / Discord xxxx" data-tp="contactPh">
+        <input id="f-contact" type="text" maxlength="100" placeholder="例：X @xxxx / Discord xxxx" data-tp="contactPh">
         <span class="hint" data-t="contactH">メールより連絡が取りやすい場合はこちらへ</span>
       </div>
       <div class="f">
         <label for="f-deadline" data-t="deadlineL">希望納期</label>
-        <input id="f-deadline" type="text" placeholder="例：2026年12月末 / 急ぎではない" data-tp="deadlinePh">
+        <input id="f-deadline" type="text" maxlength="60" placeholder="例：2026年12月末 / 急ぎではない" data-tp="deadlinePh">
       </div>
       <div class="f">
         <label for="f-budget" data-t="budgetL">ご予算</label>
-        <input id="f-budget" type="text" placeholder="例：10万円くらい / 未定" data-tp="budgetPh">
+        <input id="f-budget" type="text" maxlength="60" placeholder="例：10万円くらい / 未定" data-tp="budgetPh">
         <span class="hint" data-t="budgetH">概算と合わなくても大丈夫です。調整できる場合があります</span>
       </div>
       <div class="f">
@@ -298,10 +298,13 @@ footer a{color:var(--ink)}
       <pre id="preview"></pre>
     </div>
 
+    <p class="sublead" style="padding-left:0;margin-top:14px" data-t="privacy">入力いただいた内容は、お見積り・ご連絡・ご依頼への対応のために使います。受付にはGoogleフォームを利用しています。</p>
+
     <div class="actions">
       <button class="btn primary" id="send" data-t="send">この内容で相談する</button>
       <button class="btn ghost" id="copy" data-t="copy">内容をコピー</button>
     </div>
+    <div class="note" id="longNote" role="status" style="margin-top:14px" hidden></div>
     <p class="sublead" id="pSendNote" style="padding-left:0;margin-top:14px">
       送信すると入力内容が入った状態のフォームが開きます。うまく開かない場合は「内容をコピー」して
       <a href="mailto:gengorougames@gmail.com">gengorougames@gmail.com</a> までお送りください。
@@ -416,6 +419,8 @@ var EST_LANG=(function(){
 var EST_UI={
   ja:{gen:"げんちゃん",pick:"選んでください",can:"できること",ng:"できないこと",at:"ご注意",planLbl:"プランを選んでください（ゲームの規模とは別です）",select:"{n}を選択",
       copied:"コピーしました",copy:"内容をコピー",copyFail:"コピーできませんでした",missing:"次の項目が未入力です：",
+      longOk:"内容が長いため、文章をコピーしました。開いたフォームの「ご依頼の詳細」に貼り付けて送信してください。",
+      longNg:"内容が長いため、フォームに自動で入りません。このページの「ご依頼の詳細」の文章をコピーして、開いたフォームの「ご依頼の詳細」に貼り付けてください。",
       need:{items:"依頼したい項目",name:"お名前",mail:"メールアドレス",source:"どこで知ったか",detail:"ご依頼の詳細"}},
   en:{back:"← Back to home",nameL:"Name / Company or team",namePh:"e.g. Alex Kim / Studio Example",mailL:"Email",mailPh:"e.g. you@example.com",
       contactL:"Other ways to reach you",contactPh:"e.g. X @xxxx / Discord xxxx",contactH:"If that's easier than email",
@@ -427,6 +432,9 @@ var EST_UI={
       previewH:"What will be sent",send:"Send this inquiry",copy:"Copy details",home:"Home",req:"Required",
       gen:"Genchan",pick:"Select one",can:"What's included",ng:"Not included",at:"Note",planLbl:"Choose a plan (separate from game size)",select:"Select {n}",
       copied:"Copied",copyFail:"Couldn't copy",missing:"Please fill in: ",
+      longOk:"Your message is long, so we copied it. Please paste it into “ご依頼の詳細” (Project details) in the form that opened, then submit.",
+      longNg:"Your message is too long to fill in automatically. Please copy your project details from this page and paste them into “ご依頼の詳細” (Project details) in the form that opened.",
+      privacy:"We use the information you enter to prepare your estimate, contact you, and handle your request. Inquiries are received through Google Forms.",
       need:{items:"Items",name:"Name",mail:"Email",source:"How you heard about us",detail:"Project details"},
       title:"Quick Estimate | G3 -GenGorouGames-",
       desc:"Game development help in Unity. Pick what you need and your project size to get a rough price right away."}
@@ -896,7 +904,11 @@ function validate(){
   return true;
 }
 
-function formUrl(){
+/* Googleフォームは、URLが約8,000文字を超えるとエラー(400)になる（日本語は1字で9文字分）。余裕を見てこの長さで区切る */
+var URL_MAX = 7000;
+
+/* omit に入れた項目はURLに載せない */
+function formUrl(omit){
   var c = FORM_CONFIG;
   if(!c.baseUrl || !c.entries.detail) return null;
   var sel = selected();
@@ -917,21 +929,39 @@ function formUrl(){
   };
   var q = [];
   Object.keys(c.entries).forEach(function(k){
-    if(c.entries[k] && vals[k]) q.push(c.entries[k] + "=" + encodeURIComponent(vals[k]));
+    if(c.entries[k] && vals[k] && !(omit && omit.indexOf(k) >= 0)) q.push(c.entries[k] + "=" + encodeURIComponent(vals[k]));
   });
   return c.baseUrl + (c.baseUrl.indexOf("?") >= 0 ? "&" : "?") + q.join("&");
 }
 
 $("send").addEventListener("click", function(){
   if(!validate()){ $("err").scrollIntoView({behavior:"smooth", block:"center"}); return; }
-  var url = formUrl();
-  if(url){ window.open(url, "_blank", "noopener"); return; }
+  var url = formUrl(), note = $("longNote");
+  note.hidden = true;
+  if(url){
+    /* 長すぎるときは、詳細をURLに載せずにコピーして、フォームに貼り付けてもらう（詳細はフォームで必須なので空のままは送れない） */
+    if(url.length > URL_MAX){
+      var text = (EN ? "【英語ページからの依頼】\n" : "") + $("f-detail").value;
+      url = formUrl(["detail"]);
+      if(url.length > URL_MAX){ text = summary(); url = formUrl(["detail","items"]); }
+      note.textContent = copySync(text) ? U.longOk : U.longNg;
+      note.hidden = false;
+    }
+    window.open(url, "_blank", "noopener");
+    return;
+  }
   var sub = EN ? "[Estimate inquiry] " + ($("f-name").value || "Inquiry")
                : "【お見積り相談】" + ($("f-name").value || "お問い合わせ");
   window.location.href = "mailto:" + MAIL_TO +
     "?subject=" + encodeURIComponent(sub) +
     "&body=" + encodeURIComponent(summary());
 });
+
+/* その場でコピーする（新しいタブを開く前に終わらせるため、同期で行う） */
+function copySync(t){
+  var ta = $("clip"); ta.value = t; ta.select();
+  try{ return document.execCommand("copy"); }catch(e){ return false; }
+}
 
 $("copy").addEventListener("click", function(){
   var t = summary(), btn = $("copy"), ok = function(){
