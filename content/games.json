@@ -4,7 +4,7 @@
       "id": "domino",
       "t": "DomiDomiDomino",
       "s": "1〜4人で協力してドミノを立て、最後にみんなで倒す！ 急ぎたいのに、あわてると倒してしまう。コインで強化して、数百個の大連鎖をめざす協力ドミノアクション。ソロでも遊べます。",
-      "st": "2027.1.27 早期アクセス開始予定",
+      "st": "2027.1.28 発売予定 【体験版配信中】",
       "soon": true,
       "plat": "Steam / 1〜4人協力",
       "shots": [
@@ -18,7 +18,7 @@
       "thumb": "/img/domino_header.jpg",
       "links": [
         {
-          "label": "Steamでウィッシュリスト",
+          "label": "Steamで体験版を遊ぶ",
           "url": "https://store.steampowered.com/app/5661980/DomiDomiDomino/"
         }
       ],

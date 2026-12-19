@@ -4,7 +4,7 @@
       "id": "domino",
       "t": "DomiDomiDomino",
       "s": "1〜4人合作立起多米诺骨牌，最后大家一起推倒！想赶时间，可一着急就会碰倒。用金币强化，挑战数百块的大连锁。单人也能玩的合作多米诺动作游戏。",
-      "st": "2027.1.27 抢先体验开始",
+      "st": "2027.1.28 发售 【试玩版已上线】",
       "soon": true,
       "plat": "Steam / 1〜4人合作",
       "shots": [
@@ -18,7 +18,7 @@
       "thumb": "/img/domino_header.jpg",
       "links": [
         {
-          "label": "在Steam上加入愿望单",
+          "label": "在Steam上试玩",
           "url": "https://store.steampowered.com/app/5661980/DomiDomiDomino/"
         }
       ],

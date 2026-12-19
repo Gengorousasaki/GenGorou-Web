@@ -4,7 +4,7 @@
       "id": "domino",
       "t": "DomiDomiDomino",
       "s": "1~4명이 협력해서 도미노를 세우고, 마지막에 다 함께 쓰러뜨린다! 서두르고 싶지만, 서두르면 넘어뜨리고 만다. 코인으로 강화해서 수백 개의 대연쇄를 노리는 협력 도미노 액션. 혼자서도 즐길 수 있습니다.",
-      "st": "2027.1.27 앞서 해보기 시작 예정",
+      "st": "2027.1.28 발매 예정 【체험판 배포 중】",
       "soon": true,
       "plat": "Steam / 1~4인 협력",
       "shots": [
@@ -18,7 +18,7 @@
       "thumb": "/img/domino_header.jpg",
       "links": [
         {
-          "label": "Steam 찜하기",
+          "label": "Steam에서 체험판 플레이",
           "url": "https://store.steampowered.com/app/5661980/DomiDomiDomino/"
         }
       ],

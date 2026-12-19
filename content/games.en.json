@@ -4,7 +4,7 @@
       "id": "domino",
       "t": "DomiDomiDomino",
       "s": "Team up with 1–4 players to stand up a domino run — then knock it ALL down together. You want to hurry, but hurry and it all comes crashing down. Earn coins, buy risky upgrades, and build chain reactions of hundreds. Playable solo, too.",
-      "st": "Early Access 2027.1.27",
+      "st": "Coming 2027.1.28 [Demo available]",
       "soon": true,
       "plat": "Steam / 1–4 player co-op",
       "shots": [
@@ -18,7 +18,7 @@
       "thumb": "/img/domino_header.jpg",
       "links": [
         {
-          "label": "Wishlist on Steam",
+          "label": "Play the demo on Steam",
           "url": "https://store.steampowered.com/app/5661980/DomiDomiDomino/"
         }
       ],
