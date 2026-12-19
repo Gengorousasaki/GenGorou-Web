@@ -347,7 +347,9 @@
   ".items[d=2026.10.26#0].p": "b4d91d9fd6ba",
   ".items[d=2026.10.26#0].t": "93894ec0c930",
   ".items[d=2026.12.09#0].p": "d79c4fbd21f1",
-  ".items[d=2026.12.09#0].t": "b6fabdaf574e"
+  ".items[d=2026.12.09#0].t": "b6fabdaf574e",
+  ".items[d=2026.12.11#0].p": "d79c4fbd21f1",
+  ".items[d=2026.12.11#0].t": "e2d5b4a39c06"
  },
  "topics.ko": {
   ".items[d=2025.07.15#0].p": "0d929dfcca79",
@@ -365,7 +367,9 @@
   ".items[d=2026.10.26#0].p": "b4d91d9fd6ba",
   ".items[d=2026.10.26#0].t": "93894ec0c930",
   ".items[d=2026.12.09#0].p": "d79c4fbd21f1",
-  ".items[d=2026.12.09#0].t": "b6fabdaf574e"
+  ".items[d=2026.12.09#0].t": "b6fabdaf574e",
+  ".items[d=2026.12.11#0].p": "d79c4fbd21f1",
+  ".items[d=2026.12.11#0].t": "e2d5b4a39c06"
  },
  "topics.zh": {
   ".items[d=2025.07.15#0].p": "0d929dfcca79",
@@ -383,6 +387,8 @@
   ".items[d=2026.10.26#0].p": "b4d91d9fd6ba",
   ".items[d=2026.10.26#0].t": "93894ec0c930",
   ".items[d=2026.12.09#0].p": "d79c4fbd21f1",
-  ".items[d=2026.12.09#0].t": "b6fabdaf574e"
+  ".items[d=2026.12.09#0].t": "b6fabdaf574e",
+  ".items[d=2026.12.11#0].p": "d79c4fbd21f1",
+  ".items[d=2026.12.11#0].t": "e2d5b4a39c06"
  }
 }
