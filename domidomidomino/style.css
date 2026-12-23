@@ -102,7 +102,19 @@ h3::before { content: ""; width: 9px; height: 22px; flex: none; background: var(
 table { border-collapse: collapse; width: 100%; }
 th, td { text-align: left; vertical-align: top; padding: 7px 0; border-bottom: 2px dashed var(--line); font-weight: 500; }
 th { width: 150px; padding-right: 16px; color: #6b6055; white-space: nowrap; font-weight: 900; }
-table.keys th { width: 190px; color: var(--ink); font-weight: 900; }
+table.keys th { width: 29%; color: var(--ink); font-weight: 900; white-space: normal; padding-right: 12px; }
+table.keys td { padding-right: 12px; }
+table.keys tr.head > * { color: #6b6055; font-size: 13px; font-weight: 900; border-bottom-style: solid; }
+/* 狭い画面: 見出しの下に中身を置く（英語の長い見出しで紙からはみ出したため） */
+@media (max-width: 780px) {
+  table:not(.keys) tr, table:not(.keys) th, table:not(.keys) td { display: block; width: auto; }
+  table:not(.keys) th { padding: 8px 0 0; border-bottom: 0; white-space: normal; }
+  table:not(.keys) td { padding: 0 0 8px; overflow-wrap: anywhere; }
+  table.keys { font-size: 14px; line-height: 1.6; }
+}
+/* 中国語は、見出しの字体に無い字だけ別の字体になってまだらに見えるので、1種類にそろえる */
+html:lang(zh-Hans) { --display: "Microsoft YaHei", "PingFang SC", "Noto Sans SC", sans-serif; }
+html:lang(zh-Hans) h2, html:lang(zh-Hans) h3, html:lang(zh-Hans) .tagline, html:lang(zh-Hans) .block { font-weight: 900; }
 ul.list { margin: 0 0 12px; padding-left: 1.3em; }
 ul.list li { margin: 4px 0; }
 ul.list li::marker { color: var(--tape, var(--red)); }
