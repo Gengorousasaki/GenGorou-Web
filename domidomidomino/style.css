@@ -190,3 +190,13 @@ footer { margin: 40px auto 0; padding: 10px 18px; background: var(--ink); color:
   .biglogo, .stage .w.l, .stage .w.r { animation: none; }
   .parade img, .with-char > img, .dev img, .chain.mini span { transition: none; }
 }
+
+/* 反響の数字。ドミノの札を4枚並べた形 */
+ul.buzz { list-style: none; margin: 0 0 14px; padding: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
+ul.buzz li { margin: 0; padding: 16px 10px 14px; text-align: center; color: #fff; background: var(--blue); box-shadow: 4px 4px 0 rgba(30, 60, 110, .3); }
+ul.buzz li:nth-child(2) { background: var(--red); }
+ul.buzz li:nth-child(3) { background: var(--orange); color: var(--ink); }
+ul.buzz li:nth-child(4) { background: var(--green); color: var(--ink); }
+ul.buzz b { display: block; font-family: var(--display); font-weight: 400; font-size: 28px; line-height: 1.2; white-space: nowrap; }
+ul.buzz span { display: block; font-size: 13px; line-height: 1.4; margin-top: 4px; }
+@media (max-width: 720px) { ul.buzz { grid-template-columns: repeat(2, 1fr); } ul.buzz b { font-size: 26px; } }

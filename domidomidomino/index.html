@@ -142,6 +142,15 @@
 </section>
 <section class="sheet">
   <h2 id="press" data-t="nav_press">掲載記事</h2>
+  <!-- 反響の数字。更新したら buzz_note の日付も直す -->
+  <ul class="buzz">
+    <li><b data-t="bz1_n">129万</b><span data-t="bz1">紹介ポストの表示回数</span></li>
+    <li><b data-t="bz2_n">6,800</b><span data-t="bz2">いいね</span></li>
+    <li><b data-t="bz3_n">3,400</b><span data-t="bz3">ブックマーク</span></li>
+    <li><b data-t="bz4_n">9媒体</b><span data-t="bz4">日本・韓国・台湾で掲載</span></li>
+  </ul>
+  <p class="note"><span data-t="buzz_note">表示回数・いいね・ブックマークは、電ファミニコゲーマーのXでの紹介ポストの数字です（2026年12月23日時点）。引用では「友達とやりたい」という声が多く寄せられました。</span>
+    <a href="https://x.com/denfaminicogame/status/2132791087270105303" target="_blank" rel="noopener" data-t="buzz_link">ポストを見る</a></p>
   <ul>
     <li><a href="https://news.denfaminicogamer.jp/news/2612153g" target="_blank" rel="noopener">電ファミニコゲーマー</a>（<span data-t="press_1_date">2026年12月15日</span>）<br>
       <span data-t="press_1_title">協力してドミノを並べるゲーム『DomiDomiDomino』無料体験版がSteamにて配信中</span></li>
@@ -291,7 +300,7 @@ const UPDATED = "2026-12-17";
 // ---- 訳（日本語は HTML に書いてある文がそのまま元になる）----
 const T = {
 en: {
-  nav_press: "Press coverage", press_9_date: "December 17, 2026", press_9_title: "Feature on the free demo (Korean)", press_2_date: "December 17, 2026", press_2_title: "Demo coverage (Taiwan, Traditional Chinese)", press_1_date: "December 15, 2026", press_1_title: "News: the free demo of DomiDomiDomino, a co-op domino-building game, is out now on Steam (Japanese)", press_3_date: "December 17, 2026", press_3_title: "Demo coverage (Korean)", press_4_date: "December 21, 2026", press_4_title: "Feature with developer interview (Korean, English, Japanese)", press_5_date: "December 21, 2026", press_5_title: "Release date news (Korean)", press_6_date: "December 21, 2026", press_6_title: "News: co-op domino action coming in January (Korean)", press_7_date: "December 21, 2026", press_7_title: "New game coverage (Korean)", press_8_date: "December 21, 2026", press_8_title: "Demo coverage (Korean)",
+  nav_press: "Press coverage", bz1_n: "1.29M", bz1: "views on one post", bz2_n: "6,800", bz2: "likes", bz3_n: "3,400", bz3: "bookmarks", bz4_n: "9 outlets", bz4: "in Japan, Korea and Taiwan", buzz_note: "Views, likes and bookmarks are from a single X post about the free demo by the Japanese gaming outlet Denfaminicogamer (as of December 23, 2026). Many of the quote posts said they want to play it with friends.", buzz_link: "See the post", press_9_date: "December 17, 2026", press_9_title: "Feature on the free demo (Korean)", press_2_date: "December 17, 2026", press_2_title: "Demo coverage (Taiwan, Traditional Chinese)", press_1_date: "December 15, 2026", press_1_title: "News: the free demo of DomiDomiDomino, a co-op domino-building game, is out now on Steam (Japanese)", press_3_date: "December 17, 2026", press_3_title: "Demo coverage (Korean)", press_4_date: "December 21, 2026", press_4_title: "Feature with developer interview (Korean, English, Japanese)", press_5_date: "December 21, 2026", press_5_title: "Release date news (Korean)", press_6_date: "December 21, 2026", press_6_title: "News: co-op domino action coming in January (Korean)", press_7_date: "December 21, 2026", press_7_title: "New game coverage (Korean)", press_8_date: "December 21, 2026", press_8_title: "Demo coverage (Korean)",
   nav_facts: "Fact sheet", nav_about: "Description", nav_features: "Features", nav_trailer: "Trailer", nav_screens: "Screenshots",
   nav_logos: "Logos & key art", nav_cutouts: "Character cutouts", nav_policy: "Streaming policy", nav_team: "Developer", dev_text: "DomiDomiDomino is made by GenGorou, a solo developer.", nav_contact: "Contact",
   dl_all: "Download all assets (ZIP)", dl_zip: "Download all (ZIP)", dl_mp4: "Download MP4", yt_link: "Watch on YouTube", copy: "Copy",
@@ -347,7 +356,7 @@ en: {
   footer: "Assets on this page are free to use for coverage of DomiDomiDomino."
 },
 ko: {
-  nav_press: "보도 기사", press_9_date: "2026년 12월 17일", press_9_title: "무료 체험판 소개 기사 (한국어)", press_2_date: "2026년 12월 17일", press_2_title: "체험판 소개 기사 (대만, 번체자)", press_1_date: "2026년 12월 15일", press_1_title: "협력해서 도미노를 세우는 게임 『DomiDomiDomino』 무료 체험판 Steam 배포 소식 (일본어 기사)", press_3_date: "2026년 12월 17일", press_3_title: "무료 체험판 소개 기사 (한국어)", press_4_date: "2026년 12월 21일", press_4_title: "소개 기사 + 개발자 인터뷰 (한국어·영어·일본어)", press_5_date: "2026년 12월 21일", press_5_title: "1월 28일 출시 소식 (한국어)", press_6_date: "2026년 12월 21일", press_6_title: "1월 출시 협동 도미노 액션 소개 (한국어)", press_7_date: "2026년 12월 21일", press_7_title: "신작 소개 기사 (한국어)", press_8_date: "2026년 12월 21일", press_8_title: "체험판 소개 기사 (한국어)",
+  nav_press: "보도 기사", bz1_n: "129만", bz1: "소개 게시물 조회수", bz2_n: "6,800", bz2: "좋아요", bz3_n: "3,400", bz3: "북마크", bz4_n: "9개 매체", bz4: "일본 · 한국 · 대만에서 보도", buzz_note: "조회수 · 좋아요 · 북마크는 일본 게임 매체 전파미니코게이머(電ファミニコゲーマー)의 X 소개 게시물 기준입니다 (2026년 12월 23일 기준). 인용 게시물에는 “친구와 하고 싶다”는 반응이 많았습니다.", buzz_link: "게시물 보기", press_9_date: "2026년 12월 17일", press_9_title: "무료 체험판 소개 기사 (한국어)", press_2_date: "2026년 12월 17일", press_2_title: "체험판 소개 기사 (대만, 번체자)", press_1_date: "2026년 12월 15일", press_1_title: "협력해서 도미노를 세우는 게임 『DomiDomiDomino』 무료 체험판 Steam 배포 소식 (일본어 기사)", press_3_date: "2026년 12월 17일", press_3_title: "무료 체험판 소개 기사 (한국어)", press_4_date: "2026년 12월 21일", press_4_title: "소개 기사 + 개발자 인터뷰 (한국어·영어·일본어)", press_5_date: "2026년 12월 21일", press_5_title: "1월 28일 출시 소식 (한국어)", press_6_date: "2026년 12월 21일", press_6_title: "1월 출시 협동 도미노 액션 소개 (한국어)", press_7_date: "2026년 12월 21일", press_7_title: "신작 소개 기사 (한국어)", press_8_date: "2026년 12월 21일", press_8_title: "체험판 소개 기사 (한국어)",
   nav_facts: "기본 정보", nav_about: "게임 소개", nav_features: "특징", nav_trailer: "트레일러", nav_screens: "스크린샷",
   nav_logos: "로고 · 키 아트", nav_cutouts: "캐릭터 이미지", nav_policy: "방송 가이드라인", nav_team: "개발자", dev_text: "DomiDomiDomino는 GenGorou가 혼자서 개발하고 있습니다.", nav_contact: "연락처",
   dl_all: "모든 자료 다운로드 (ZIP)", dl_zip: "한꺼번에 다운로드 (ZIP)", dl_mp4: "MP4 다운로드", yt_link: "YouTube에서 보기", copy: "복사",
@@ -403,7 +412,7 @@ ko: {
   footer: "이 페이지의 자료는 『DomiDomiDomino』를 소개하는 목적으로 자유롭게 사용하실 수 있습니다."
 },
 zh: {
-  nav_press: "媒体报道", press_9_date: "2026年12月17日", press_9_title: "免费试玩版介绍（韩语）", press_2_date: "2026年12月17日", press_2_title: "试玩版报道（台湾，繁体中文）", press_1_date: "2026年12月15日", press_1_title: "合作摆放骨牌的游戏《DomiDomiDomino》免费试玩版已在Steam上线（日文报道）", press_3_date: "2026年12月17日", press_3_title: "试玩版报道（韩文）", press_4_date: "2026年12月21日", press_4_title: "介绍文章＋开发者访谈（韩文、英文、日文）", press_5_date: "2026年12月21日", press_5_title: "1月28日发售消息（韩文）", press_6_date: "2026年12月21日", press_6_title: "1月发售的合作骨牌动作游戏介绍（韩文）", press_7_date: "2026年12月21日", press_7_title: "新作介绍（韩文）", press_8_date: "2026年12月21日", press_8_title: "试玩版报道（韩文）",
+  nav_press: "媒体报道", bz1_n: "129万", bz1: "介绍帖子的浏览量", bz2_n: "6,800", bz2: "点赞", bz3_n: "3,400", bz3: "收藏", bz4_n: "9家媒体", bz4: "日本、韩国、台湾地区报道", buzz_note: "浏览量、点赞和收藏数来自日本游戏媒体“電ファミニコゲーマー”在X上发布的介绍帖子（截至2026年12月23日）。引用帖中有很多人表示“想和朋友一起玩”。", buzz_link: "查看帖子", press_9_date: "2026年12月17日", press_9_title: "免费试玩版介绍（韩语）", press_2_date: "2026年12月17日", press_2_title: "试玩版报道（台湾，繁体中文）", press_1_date: "2026年12月15日", press_1_title: "合作摆放骨牌的游戏《DomiDomiDomino》免费试玩版已在Steam上线（日文报道）", press_3_date: "2026年12月17日", press_3_title: "试玩版报道（韩文）", press_4_date: "2026年12月21日", press_4_title: "介绍文章＋开发者访谈（韩文、英文、日文）", press_5_date: "2026年12月21日", press_5_title: "1月28日发售消息（韩文）", press_6_date: "2026年12月21日", press_6_title: "1月发售的合作骨牌动作游戏介绍（韩文）", press_7_date: "2026年12月21日", press_7_title: "新作介绍（韩文）", press_8_date: "2026年12月21日", press_8_title: "试玩版报道（韩文）",
   nav_facts: "基本信息", nav_about: "游戏介绍", nav_features: "特色", nav_trailer: "宣传片", nav_screens: "截图",
   nav_logos: "标志与主视觉图", nav_cutouts: "角色抠图", nav_policy: "直播与视频规范", nav_team: "开发者", dev_text: "DomiDomiDomino 由 GenGorou 一人开发。", nav_contact: "联系方式",
   dl_all: "下载全部素材 (ZIP)", dl_zip: "打包下载 (ZIP)", dl_mp4: "下载 MP4", yt_link: "在 YouTube 观看", copy: "复制",
