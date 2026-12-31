@@ -41,6 +41,9 @@ b { font-weight: 900; }
 .biglogo { width: min(860px, 94%); margin: 0 auto 18px;
   filter: drop-shadow(4px 0 0 #fff) drop-shadow(-4px 0 0 #fff) drop-shadow(0 4px 0 #fff) drop-shadow(0 -4px 0 #fff) drop-shadow(6px 8px 0 rgba(30, 60, 110, .28)); }
 .tagline { display: inline-block; margin: 0 0 22px; padding: 6px 20px; background: #fff; font-family: var(--display); font-size: clamp(16px, 2.4vw, 26px); line-height: 1.5; transform: rotate(-1.2deg); box-shadow: 5px 5px 0 rgba(30, 60, 110, .28); }
+.quick { margin: 0 0 20px; font-weight: 900; font-size: 17px; line-height: 1.6; }
+.pvline { width: fit-content; max-width: 100%; margin: 22px auto 14px; padding: 8px 18px; background: var(--paper); font-size: 14px; box-shadow: 5px 5px 0 rgba(30, 60, 110, .28); }
+.when { color: #6b6055; font-size: 14px; }
 .cta { display: flex; flex-wrap: wrap; justify-content: center; gap: 14px; margin: 0 0 30px; }
 /* 積み木のボタン（押すと沈む） */
 .block { display: inline-block; padding: 10px 22px; font-family: var(--display); font-size: 16px; text-decoration: none; background: var(--red); color: #fff; box-shadow: 0 7px 0 #8f1218; transition: transform .06s, box-shadow .06s; }
@@ -52,19 +55,22 @@ b { font-weight: 900; }
 
 .stage { position: relative; z-index: 1; display: flex; align-items: flex-end; justify-content: center; max-width: 1180px; margin: 0 auto; }
 .stage .w { height: 300px; width: auto; flex: none; position: relative; z-index: 2; }
-.stage .w.l { margin-right: -46px; }
-.stage .w.r { margin-left: -46px; }
+/* 動画の再生ボタンとメニューに重ならないよう、テレビの枠の外に立たせる */
+.stage .w.l { margin-right: -14px; }
+.stage .w.r { margin-left: -14px; }
 .tv { flex: 0 1 780px; min-width: 0; position: relative; margin-bottom: 58px; border: 16px solid var(--ink); border-bottom-width: 22px; background: #000; box-shadow: 8px 8px 0 rgba(30, 60, 110, .28); }
 .tv video { width: 100%; display: block; aspect-ratio: 16/9; background: #000; }
 /* テレビの支柱と台 */
 .tv::before { content: ""; position: absolute; left: 50%; bottom: -66px; width: 34px; height: 44px; margin-left: -17px; background: var(--ink); }
 .tv::after { content: ""; position: absolute; left: 50%; bottom: -80px; width: 260px; height: 14px; margin-left: -130px; background: var(--ink); }
 .floor { position: relative; z-index: 0; height: 96px; margin: -52px -20px 0; background: url("img/floor.jpg") repeat-x; background-size: auto 220px; border-top: 8px solid #f4efe4; }
-/* 狭い画面: 作業員は小さくして、テレビの下の角に重ねる。目次は2段目に回す */
+/* 狭い画面: 作業員は小さくして、テレビの下の床に立たせる。目次は2段目に回す */
 @media (max-width: 900px) {
-  .stage .w { position: absolute; bottom: 44px; height: 150px; z-index: 3; }
-  .stage .w.l { left: -14px; margin: 0; }
-  .stage .w.r { right: -14px; margin: 0; }
+  .tv { margin-bottom: 96px; }
+  .floor { margin-top: -66px; }
+  .stage .w { position: absolute; bottom: 0; height: 104px; z-index: 3; }
+  .stage .w.l { left: 0; margin: 0; }
+  .stage .w.r { right: 0; margin: 0; }
   .bar { flex-wrap: wrap; gap: 4px 14px; }
   .bar .langs { margin-left: auto; }
   .bar .nav { order: 3; flex: 1 0 100%; }
@@ -85,8 +91,9 @@ b { font-weight: 900; }
 .sheet:nth-of-type(7n+2) { --tape: var(--sky); }
 .sheet:nth-of-type(7n+3) { --tape: var(--yellow); }
 .sheet:nth-of-type(7n+4) { --tape: var(--orange); }
-.sheet:nth-of-type(7n+5) { --tape: var(--red); }
-.sheet:nth-of-type(7n+6) { --tape: var(--blue); }
+/* 赤と青は、上に乗る黒い見出しが読みにくいので使わない */
+.sheet:nth-of-type(7n+5) { --tape: var(--green); }
+.sheet:nth-of-type(7n+6) { --tape: var(--yellow); }
 .sheet:nth-of-type(7n+7) { --tape: var(--teal); }
 .sheet:nth-of-type(even)::before { transform: rotate(1.6deg); left: 22%; }
 .sheet:nth-of-type(3n)::before { left: 76%; }
@@ -94,7 +101,7 @@ b { font-weight: 900; }
 h2 { display: inline-block; margin: 0 0 18px; font-family: var(--display); font-weight: 400; font-size: 27px; line-height: 1.35; scroll-margin-top: 80px;
   /* 蛍光ペンで下半分を塗る */
   background: linear-gradient(transparent 58%, var(--tape, var(--yellow)) 58%); padding: 0 6px; }
-h3 { font-family: var(--display); font-weight: 400; font-size: 17px; margin: 28px 0 8px; display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+h3 { font-family: var(--display); font-weight: 400; font-size: 17px; margin: 28px 0 8px; display: flex; align-items: center; gap: 10px; }
 /* 小見出しの前に立っているドミノ */
 h3::before { content: ""; width: 9px; height: 22px; flex: none; background: var(--tape, var(--red)); transform: rotate(9deg); box-shadow: 2px 1px 0 rgba(0, 0, 0, .2); }
 .note { font-size: 14px; color: #6b6055; }
@@ -114,6 +121,12 @@ table.keys tr.head > * { color: #6b6055; font-size: 13px; font-weight: 900; bord
 }
 /* 中国語は、見出しの字体に無い字だけ別の字体になってまだらに見えるので、1種類にそろえる */
 html:lang(zh-Hans) { --display: "Microsoft YaHei", "PingFang SC", "Noto Sans SC", sans-serif; }
+/* 韓国語も同じ理由で1種類にそろえる */
+html:lang(ko) { --display: "Malgun Gothic", "Apple SD Gothic Neo", "Noto Sans KR", sans-serif; }
+html:is(:lang(ko), :lang(zh-Hans)) :is(h2, h3, .tagline, .block, .name, .stages b, .buzz b) { font-weight: 900; }
+/* 本文も、字ごとに違う字体が混ざらないようにそろえる */
+html:lang(zh-Hans) body { font-family: "Microsoft YaHei", "PingFang SC", "Noto Sans SC", sans-serif; }
+html:lang(ko) body { font-family: "Malgun Gothic", "Apple SD Gothic Neo", "Noto Sans KR", sans-serif; }
 html:lang(zh-Hans) h2, html:lang(zh-Hans) h3, html:lang(zh-Hans) .tagline, html:lang(zh-Hans) .block { font-weight: 900; }
 ul.list { margin: 0 0 12px; padding-left: 1.3em; }
 ul.list li { margin: 4px 0; }
@@ -143,10 +156,12 @@ video { width: 100%; background: #000; display: block; }
 /* スクリーンショット: 写真のように白いふちを付けて、少し傾けて貼る */
 .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 16px 14px; }
 .grid a { display: block; aspect-ratio: 16/9; background: #eee; border: 5px solid #fff; box-shadow: 3px 3px 0 rgba(0, 0, 0, .25); transition: transform .12s; }
-.grid a:nth-child(3n+1) { transform: rotate(-1.1deg); }
-.grid a:nth-child(3n+2) { transform: rotate(.7deg); }
-.grid a:nth-child(3n) { transform: rotate(-.4deg); }
-.grid a:hover { transform: rotate(0) scale(1.05); background: #eee; position: relative; z-index: 2; }
+.grid figure:nth-child(3n+1) a { transform: rotate(-1.1deg); }
+.grid figure:nth-child(3n+2) a { transform: rotate(.7deg); }
+.grid figure:nth-child(3n) a { transform: rotate(-.4deg); }
+.grid figure { margin: 0; }
+.grid figcaption { font-size: 13px; line-height: 1.6; margin-top: 8px; }
+.grid figure a:hover { transform: rotate(0) scale(1.05); background: #eee; position: relative; z-index: 2; }
 .grid img { width: 100%; height: 100%; object-fit: cover; }
 .figs { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 16px 12px; }
 .figs figure { margin: 0; font-size: 13px; }
@@ -212,3 +227,16 @@ ul.buzz li:nth-child(4) { background: var(--green); color: var(--ink); }
 ul.buzz b { display: block; font-family: var(--display); font-weight: 400; font-size: 28px; line-height: 1.2; white-space: nowrap; }
 ul.buzz span { display: block; font-size: 13px; line-height: 1.4; margin-top: 4px; }
 @media (max-width: 720px) { ul.buzz { grid-template-columns: repeat(2, 1fr); } ul.buzz b { font-size: 26px; } }
+
+/* 広がる舞台: 写真を5枚、小さい所から大きい所へ並べる */
+ol.stages { list-style: none; margin: 14px 0 34px; padding: 0; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 12px; align-items: end; }
+ol.stages .pic { aspect-ratio: 4/3; border: 5px solid #fff; box-shadow: 3px 3px 0 rgba(0, 0, 0, .22); overflow: hidden; background: #BFDCF3; }
+ol.stages li:nth-child(odd) .pic { transform: rotate(-1deg); }
+ol.stages li:nth-child(even) .pic { transform: rotate(1deg); }
+ol.stages img { width: 100%; height: 100%; object-fit: cover; }
+ol.stages b { display: block; margin-top: 10px; font-family: var(--display); font-weight: 400; font-size: 22px; line-height: 1.2; white-space: nowrap; }
+ol.stages span { display: block; font-size: 14px; line-height: 1.5; }
+@media (max-width: 780px) { ol.stages { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px 14px; } ol.stages li:last-child { grid-column: 1 / -1; } ol.stages li:last-child .pic { aspect-ratio: 16/9; } }
+@media (max-width: 780px) { .cta { gap: 13px 10px; margin-bottom: 22px; } .cta .block { font-size: 13px; padding: 7px 12px; } .chain.mini { display: none; } .quick { font-size: 15px; } }
+/* 特徴の最後が1つだけ余ったら、横いっぱいに見せる */
+.feats > div:last-child:nth-child(odd) { grid-column: 1 / -1; }
